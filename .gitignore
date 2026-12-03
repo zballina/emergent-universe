@@ -1,0 +1,22 @@
+# Local Python environments and generated artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.uv-cache/
+
+# Local research outputs and notebook checkpoints
+results/
+.ipynb_checkpoints/
+
+# Local secrets and OS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
